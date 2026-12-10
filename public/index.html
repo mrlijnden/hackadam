@@ -54,6 +54,8 @@
       #done { font-size: 22px; }
       @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
       footer { margin-top: 68px; padding-bottom: 48px; font-size: 16px; }
+      .host { display: flex; width: fit-content; align-items: center; gap: 10px; margin-top: 28px; }
+      .host svg { flex: none; }
       .hole { position: absolute; border-radius: 50%; background: var(--hole); box-shadow: inset 5px 7px 0 var(--hole-edge); }
       .h1 { width: 150px; height: 150px; right: -46px; top: -52px; }
       .h2 { width: 54px; height: 54px; right: 130px; top: 26px; }
@@ -117,6 +119,7 @@
     </main>
     <footer>
       Run by <a href="https://x.com/Abnerhout">Abner van den Hout</a> and <a href="https://x.com/mauricekleine">Maurice Kleine</a>. Part of the <a href="https://hacka.network">Hacka* network</a>, with groups all around the world.
+      <a class="host" href="https://wolkie.app"><svg viewBox="0 0 26 14" width="39" height="21" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true"><path d="M9 0h6v1h-6zM7 1h2v1h-2zM15 1h2v1h-2zM6 2h1v1h-1zM17 2h1v1h-1zM5 3h1v1h-1zM16 3h2v1h-2zM19 3h3v1h-3zM5 4h1v1h-1zM18 4h1v1h-1zM22 4h1v1h-1zM2 5h4v1h-4zM22 5h1v1h-1zM1 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h4v1h-4zM0 7h1v1h-1zM9 7h1v1h-1zM11 7h1v1h-1zM13 7h1v1h-1zM15 7h1v1h-1zM17 7h1v1h-1zM19 7h1v1h-1zM21 7h1v1h-1zM23 7h2v1h-2zM0 8h1v1h-1zM2 8h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM8 8h1v1h-1zM10 8h1v1h-1zM12 8h1v1h-1zM14 8h1v1h-1zM16 8h1v1h-1zM18 8h1v1h-1zM20 8h1v1h-1zM22 8h1v1h-1zM24 8h2v1h-2zM0 9h2v1h-2zM3 9h1v1h-1zM5 9h1v1h-1zM7 9h1v1h-1zM9 9h1v1h-1zM11 9h1v1h-1zM13 9h1v1h-1zM15 9h1v1h-1zM17 9h1v1h-1zM19 9h1v1h-1zM21 9h1v1h-1zM23 9h1v1h-1zM25 9h1v1h-1zM0 10h1v1h-1zM2 10h1v1h-1zM4 10h1v1h-1zM6 10h1v1h-1zM8 10h1v1h-1zM10 10h1v1h-1zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h2v1h-2zM0 11h2v1h-2zM3 11h1v1h-1zM5 11h1v1h-1zM7 11h1v1h-1zM9 11h1v1h-1zM11 11h1v1h-1zM13 11h1v1h-1zM15 11h1v1h-1zM17 11h1v1h-1zM19 11h1v1h-1zM21 11h1v1h-1zM23 11h2v1h-2zM1 12h23v1h-23zM2 13h21v1h-21z" /></svg>Hosted on Wolkie</a>
     </footer>
     <script>
       const $ = (id) => document.getElementById(id);
