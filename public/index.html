@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hackadam: a monthly build day in Amsterdam</title>
+    <meta name="description" content="One Thursday a month, about 15 people in Amsterdam get together to build their own apps, startups and gadgets. Intros in the morning, demos in the afternoon." />
+    <meta name="theme-color" content="#ffc93c" />
+    <link rel="canonical" href="https://hackadam.nl/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://hackadam.nl/" />
+    <meta property="og:title" content="Hackadam" />
+    <meta property="og:description" content="One Thursday a month, we get together in Amsterdam to build our own things." />
+    <meta property="og:image" content="https://hackadam.nl/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧀</text></svg>" />
+    <link rel="preload" href="/bagel.woff2" as="font" type="font/woff2" crossorigin />
+    <style>
+      @font-face { font-family: "Bagel Fat One"; src: url(/bagel.woff2) format("woff2"); font-display: swap; }
+      @font-face { font-family: "Atkinson Hyperlegible"; src: url(/atkinson-400.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+      @font-face { font-family: "Atkinson Hyperlegible"; src: url(/atkinson-700.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+      :root { --gouda: #ffc93c; --hole: #eda91c; --hole-edge: #d18d0c; --wax: #b8142b; --wax-dark: #930d20; --ink: #2b1605; }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--gouda); color: var(--ink); font: 400 18px/1.5 "Atkinson Hyperlegible", system-ui, sans-serif; overflow-x: clip; }
+      main, footer { position: relative; max-width: 808px; margin: 0 auto; padding: 0 24px; }
+      main { padding-top: 96px; }
+      h1, h2 { margin: 0; font-family: "Bagel Fat One", system-ui, sans-serif; font-weight: 400; line-height: 1; }
+      h1 { font-size: clamp(54px, 17vw, 150px); letter-spacing: -0.02em; margin-left: -0.04em; }
+      h2 { font-size: 30px; margin-bottom: 16px; }
+      p { margin: 0; max-width: 34em; }
+      a { color: inherit; text-underline-offset: 3px; }
+      a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+      .lead { margin: 20px 0 32px; max-width: 25em; font-size: clamp(20px, 3.4vw, 26px); line-height: 1.4; }
+      .next { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; }
+      .next p { max-width: 21em; }
+      .btn { flex: none; padding: 15px 28px; border-radius: 99px; background: var(--wax); color: #fff; font-size: 20px; font-weight: 700; text-decoration: none; }
+      button.btn { border: 0; font-family: inherit; cursor: pointer; margin-top: 28px; }
+      .btn:disabled { opacity: 0.6; cursor: wait; }
+      .btn:hover { background: var(--wax-dark); }
+      figure { margin: 44px 0 0; }
+      figure img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 14px; background: var(--hole); }
+      figcaption { margin-top: 10px; font-size: 16px; }
+      section { position: relative; margin-top: 68px; }
+      ol { list-style: none; margin: 0; padding: 0; }
+      li { display: grid; grid-template-columns: 5em 1fr; padding: 9px 0; }
+      form { max-width: 34em; }
+      label { display: block; margin: 22px 0 6px; font-weight: 700; }
+      input, textarea { display: block; width: 100%; padding: 12px 14px; border: 2px solid var(--ink); border-radius: 10px; background: #fff4d1; color: var(--ink); font: inherit; }
+      textarea { resize: vertical; }
+      ::placeholder { color: #75592f; opacity: 1; }
+      #error { margin-top: 22px; font-weight: 700; }
+      #done { font-size: 22px; }
+      @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+      footer { margin-top: 68px; padding-bottom: 48px; font-size: 16px; }
+      .host { display: flex; width: fit-content; align-items: center; gap: 10px; margin-top: 28px; }
+      .host svg { flex: none; }
+      .hole { position: absolute; border-radius: 50%; background: var(--hole); box-shadow: inset 5px 7px 0 var(--hole-edge); }
+      .h1 { width: 150px; height: 150px; right: -46px; top: -52px; }
+      .h2 { width: 54px; height: 54px; right: 130px; top: 26px; }
+      .h3 { width: 120px; height: 120px; right: -60px; top: 60px; }
+      .h4 { width: 38px; height: 38px; right: 72px; top: 178px; }
+      @media (max-width: 700px) {
+        main { padding-top: 84px; }
+        .h1 { width: 110px; height: 110px; }
+        .h2 { width: 34px; height: 34px; right: 92px; top: 20px; }
+        .h3, .h4 { display: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <i class="hole h1"></i><i class="hole h2"></i>
+    <main>
+      <h1>Hackadam</h1>
+      <p class="lead">One Thursday a month, about 15 people in Amsterdam get together to build their own thing. You say what you’re making in the morning and show it in the afternoon.</p>
+      <div class="next">
+        <a class="btn" href="#join">Ask to join</a>
+        <!-- NEXT DATE: fill in data-date, e.g. data-date="2027-01-14", then run `wolkie deploy`.
+             Once that day is over, the text below comes back by itself. -->
+        <p id="next" data-date="">We’ll send you the next date.</p>
+      </div>
+      <figure>
+        <img id="photo" src="/photo.jpg" width="1200" height="900" alt="People with laptops on green sofas at a Hackadam, smiling at the camera" />
+        <figcaption id="caption">Hackadam, 26 November 2026</figcaption>
+      </figure>
+      <section>
+        <i class="hole h3"></i><i class="hole h4"></i>
+        <h2>The day</h2>
+        <ol>
+          <li><b>10:30</b><span>Intros. Who you are and what you’re working on.</span></li>
+          <li><b>12:00</b><span>Lunch together somewhere.</span></li>
+          <li><b>16:30</b><span>Demos. Show what you made today, or just watch.</span></li>
+          <li><b>17:00</b><span>Hangout.</span></li>
+        </ol>
+      </section>
+      <section>
+        <h2>Is this for you?</h2>
+        <p>Yes, if you’re building your own app, startup or gadget. Coders, designers and hardware people all come. It doesn’t have to be finished, or any good yet.</p>
+      </section>
+      <section id="join">
+        <h2>Ask to join</h2>
+        <p id="intro">Tell us who you are and what you’re building. We’ll email you the details, including where it is.</p>
+        <form id="form">
+          <label for="name">Name</label>
+          <input id="name" name="name" autocomplete="name" placeholder="Jan Gouda" required />
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="kaas@cheese.com" required />
+          <label for="link">X or LinkedIn (optional)</label>
+          <input id="link" name="link" autocomplete="off" autocapitalize="none" />
+          <label for="project">What are you building?</label>
+          <textarea id="project" name="project" rows="4" placeholder="An idea is fine too" required></textarea>
+          <p id="error" role="alert" hidden>That didn’t send. Try again, or <a href="https://tally.so/r/waVV1B">use this form instead</a>.</p>
+          <button class="btn" id="send">Send</button>
+          <noscript><p>This form needs JavaScript. <a href="https://tally.so/r/waVV1B">Use this one instead</a>.</p></noscript>
+        </form>
+        <p id="done" tabindex="-1" hidden>Got it, thanks! We’ll email you the details.</p>
+      </section>
+    </main>
+    <footer>
+      Run by <a href="https://x.com/Abnerhout">Abner van den Hout</a> and <a href="https://x.com/mauricekleine">Maurice Kleine</a>. Part of the <a href="https://hacka.network">Hacka* network</a>, with groups all around the world.
+      <a class="host" href="https://wolkie.app"><svg viewBox="0 0 26 14" width="39" height="21" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true"><path d="M9 0h6v1h-6zM7 1h2v1h-2zM15 1h2v1h-2zM6 2h1v1h-1zM17 2h1v1h-1zM5 3h1v1h-1zM16 3h2v1h-2zM19 3h3v1h-3zM5 4h1v1h-1zM18 4h1v1h-1zM22 4h1v1h-1zM2 5h4v1h-4zM22 5h1v1h-1zM1 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h4v1h-4zM0 7h1v1h-1zM9 7h1v1h-1zM11 7h1v1h-1zM13 7h1v1h-1zM15 7h1v1h-1zM17 7h1v1h-1zM19 7h1v1h-1zM21 7h1v1h-1zM23 7h2v1h-2zM0 8h1v1h-1zM2 8h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM8 8h1v1h-1zM10 8h1v1h-1zM12 8h1v1h-1zM14 8h1v1h-1zM16 8h1v1h-1zM18 8h1v1h-1zM20 8h1v1h-1zM22 8h1v1h-1zM24 8h2v1h-2zM0 9h2v1h-2zM3 9h1v1h-1zM5 9h1v1h-1zM7 9h1v1h-1zM9 9h1v1h-1zM11 9h1v1h-1zM13 9h1v1h-1zM15 9h1v1h-1zM17 9h1v1h-1zM19 9h1v1h-1zM21 9h1v1h-1zM23 9h1v1h-1zM25 9h1v1h-1zM0 10h1v1h-1zM2 10h1v1h-1zM4 10h1v1h-1zM6 10h1v1h-1zM8 10h1v1h-1zM10 10h1v1h-1zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h2v1h-2zM0 11h2v1h-2zM3 11h1v1h-1zM5 11h1v1h-1zM7 11h1v1h-1zM9 11h1v1h-1zM11 11h1v1h-1zM13 11h1v1h-1zM15 11h1v1h-1zM17 11h1v1h-1zM19 11h1v1h-1zM21 11h1v1h-1zM23 11h2v1h-2zM1 12h23v1h-23zM2 13h21v1h-21z" /></svg>Hosted on Wolkie</a>
+    </footer>
+    <script>
+      const $ = (id) => document.getElementById(id);
+      const TZ = "Europe/Amsterdam";
+
+      // Show the next date only while it is today or later in Amsterdam.
+      const next = $("next").dataset.date;
+      const today = new Date().toLocaleDateString("sv-SE", { timeZone: TZ });
+      if (/^\d{4}-\d\d-\d\d$/.test(next) && next >= today) {
+        const day = new Date(next + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", timeZone: TZ });
+        $("next").textContent = "Next one: " + day.replace(",", "");
+      }
+
+      // Sends to the Tally form (tally.so/r/waVV1B), so sign-ups stay in one inbox. This is the
+      // endpoint Tally's own page uses, not a documented API. If it fails, we link to Tally.
+      // The keys are that form's field ids: they change if a field is deleted and re-added there.
+      const FIELDS = {
+        name: "4fcfaeeb-f5e6-4dce-965f-105def7b245e",
+        email: "c9ccb6a7-9916-48bd-b112-f266f7127f0a",
+        link: "ba66e26e-9b5a-4c69-bafa-02b5de37b1bd",
+        project: "8df5b63a-49a9-491a-82a1-bec6ea155595",
+      };
+      $("form").addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const responses = {};
+        for (const [name, value] of new FormData(e.target)) if (value.trim()) responses[FIELDS[name]] = value.trim();
+        $("error").hidden = true;
+        $("send").disabled = true;
+        $("send").textContent = "Sending";
+        try {
+          const res = await fetch("https://api.tally.so/forms/waVV1B/respond", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ sessionUuid: crypto.randomUUID(), respondentUuid: crypto.randomUUID(), responses, captchas: {}, isCompleted: true, password: null, locale: "en" }),
+          });
+          if (!res.ok || !(await res.json()).submissionId) throw new Error("Tally answered " + res.status);
+          $("form").hidden = $("intro").hidden = true;
+          $("done").hidden = false;
+          $("done").focus();
+        } catch (err) {
+          console.warn(err);
+          $("error").hidden = false;
+          $("send").disabled = false;
+          $("send").textContent = "Send";
+        }
+      });
+
+      // photo.jpg is the fallback. hacka.network only lists the newest photos of all
+      // cities, so use theirs only when it has a Hackadam photo newer than the saved one.
+      const SAVED_PHOTO_ID = 467;
+      const PHOTOS = "https://bot.hacka.network/api/photos/";
+      (async () => {
+        const { photos } = await (await fetch(PHOTOS)).json();
+        const latest = photos.filter((p) => p.node_name === "Hackadam" && p.id > SAVED_PHOTO_ID).sort((a, b) => b.id - a.id)[0];
+        if (!latest) return;
+        const img = new Image();
+        await new Promise((ok, fail) => {
+          img.onload = ok;
+          img.onerror = fail;
+          img.src = PHOTOS + latest.id + "/image";
+        });
+        $("photo").src = img.src;
+        $("photo").alt = "Group photo from the latest Hackadam";
+        $("caption").textContent = "Hackadam, " + new Date(latest.created).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: TZ });
+      })().catch((e) => console.warn("Keeping the saved photo:", e));
+    </script>
+  </body>
+</html>
